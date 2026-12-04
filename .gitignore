@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+checkpoints/
+# benchmark: dati scaricati, sorgenti di terze parti e output pesanti
+bench/downloads/
+bench/data/
+bench/out/
